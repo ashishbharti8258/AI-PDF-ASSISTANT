@@ -1,0 +1,19 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Local data
+data/
+vectorstore/
+
+# Generated reports
+evaluation/results.csv
+
+# Editor
+.vscode/

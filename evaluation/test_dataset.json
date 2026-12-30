@@ -1,0 +1,14 @@
+[
+    {
+        "question": "Write a question whose answer is in your PDF",
+        "reference_answer": "Write the correct answer using the PDF",
+        "source": "your_document.pdf",
+        "relevant_pages": [1, 2]
+    },
+    {
+        "question": "Write another question about the document",
+        "reference_answer": "Write its correct answer using the PDF",
+        "source": "your_document.pdf",
+        "relevant_pages": [3]
+    }
+]
